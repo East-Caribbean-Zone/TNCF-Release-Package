@@ -7,7 +7,7 @@ Download page for the Curaçao FIR (TNCF) EuroScope sector package. EuroScope ca
 1. In EuroScope, open **Open SCT → Download Sector Files…**.
 2. Fill in the fields below the provider list, then click **New**:
    - **Name:** `TNCF Curacao FIR - VATCAR`
-   - **URL:** `https://github.com/East-Caribbean-Zone/TNCF-Release-Package/releases/latest/download/TNCF_Sector_Provider.txt`
+   - **URL:** `https://curacao.vatcar.net/wp-content/uploads/2026/12/TNCF_Sector_Provider.txt`
    - **Filename:** `TNCF_Sector_Provider.txt` in the folder where you want the package, e.g. `C:\EuroScope\TNCF\TNCF_Sector_Provider.txt`. The package is unpacked into that folder.
 3. Tick **A** on the new provider and click **Download**.
 4. Under **Provided Sector Files**, tick **A** on the package you need and click **Download**:
